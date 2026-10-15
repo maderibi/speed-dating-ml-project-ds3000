@@ -1,0 +1,11 @@
+Model,Split,Accuracy,Balanced Acc.,Precision,Recall,F1,ROC-AUC,PR-AUC,Parameters,Train time (s),Inference time (s),Seed,Notes
+Majority class,Validation,0.8353,0.5,0.0,0.0,0.0,0.5,0.1647,0,0.0006,0.0001,42,Always predicts no match
+Majority class,Test,0.8353,0.5,0.0,0.0,0.0,0.5,0.1647,0,0.0006,0.0,42,Always predicts no match
+Logistic regression (MLE),Validation,0.8604,0.6604,0.6329,0.3623,0.4608,0.8015,0.5376,334,0.1425,0.0002,42,No penalty; L-BFGS maximum likelihood
+Logistic regression (MLE),Test,0.8502,0.634,0.585,0.3116,0.4066,0.8218,0.5032,334,0.1425,0.0002,42,No penalty; L-BFGS maximum likelihood
+Logistic regression (L2),Validation,0.8699,0.6633,0.7101,0.3551,0.4734,0.8402,0.5871,334,0.0439,0.0002,42,"L2 penalty, C=1"
+Logistic regression (L2),Test,0.8514,0.6216,0.6063,0.279,0.3821,0.856,0.5357,334,0.0439,0.0002,42,"L2 penalty, C=1"
+SVM (RBF),Validation,0.8693,0.6265,0.8202,0.2645,0.4,0.8531,0.622,1996,0.7305,0.2284,42,"RBF kernel, C=1, gamma='scale'"
+SVM (RBF),Test,0.8622,0.6048,0.7922,0.221,0.3456,0.8584,0.5732,1996,0.7305,0.2287,42,"RBF kernel, C=1, gamma='scale'"
+KNN (k=5),Validation,0.8335,0.5877,0.488,0.221,0.3042,0.7026,0.312,0,0.0007,0.268,42,"k=5, stores all training rows"
+KNN (k=5),Test,0.8317,0.5749,0.4732,0.192,0.2732,0.6703,0.2956,0,0.0007,0.2744,42,"k=5, stores all training rows"
