@@ -1,11 +1,11 @@
 Model,Split,Accuracy,Balanced Acc.,Precision,Recall,F1,ROC-AUC,PR-AUC,Parameters,Train time (s),Inference time (s),Seed,Notes
-Majority class,Validation,0.8353,0.5,0.0,0.0,0.0,0.5,0.1647,0,0.0026,0.0003,42,Always predicts no match
-Majority class,Test,0.8353,0.5,0.0,0.0,0.0,0.5,0.1647,0,0.0026,0.0001,42,Always predicts no match
-Logistic regression (MLE),Validation,0.8598,0.6601,0.6289,0.3623,0.4598,0.7987,0.5358,334,0.5982,0.001,42,No penalty; L-BFGS maximum likelihood
-Logistic regression (MLE),Test,0.8467,0.629,0.5638,0.3043,0.3953,0.8192,0.5022,334,0.5982,0.0011,42,No penalty; L-BFGS maximum likelihood
-Logistic regression (L2),Validation,0.8699,0.6633,0.7101,0.3551,0.4734,0.8402,0.5871,334,0.2273,0.001,42,"L2 penalty, C=1"
-Logistic regression (L2),Test,0.8514,0.6216,0.6063,0.279,0.3821,0.856,0.5357,334,0.2273,0.0009,42,"L2 penalty, C=1"
-SVM (RBF),Validation,0.8693,0.6265,0.8202,0.2645,0.4,0.8531,0.622,1996,2.7792,0.8274,42,"RBF kernel, C=1, gamma='scale'"
-SVM (RBF),Test,0.8622,0.6048,0.7922,0.221,0.3456,0.8584,0.5732,1996,2.7792,0.8359,42,"RBF kernel, C=1, gamma='scale'"
-KNN (k=5),Validation,0.8335,0.5877,0.488,0.221,0.3042,0.7026,0.312,0,0.0046,0.8877,42,"k=5, stores all training rows"
-KNN (k=5),Test,0.8317,0.5749,0.4732,0.192,0.2732,0.6703,0.2956,0,0.0046,0.8901,42,"k=5, stores all training rows"
+Majority class,Validation,0.8353,0.5,0.0,0.0,0.0,0.5,0.1647,0,0.0028,0.0003,42,Always predicts no match
+Majority class,Test,0.8353,0.5,0.0,0.0,0.0,0.5,0.1647,0,0.0028,0.0,42,Always predicts no match
+Logistic regression (MLE),Validation,0.8592,0.6583,0.6266,0.3587,0.4562,0.8001,0.5365,334,0.373,0.0006,42,No penalty; L-BFGS maximum likelihood
+Logistic regression (MLE),Test,0.8484,0.63,0.5753,0.3043,0.3981,0.8207,0.5036,334,0.373,0.0005,42,No penalty; L-BFGS maximum likelihood
+Logistic regression (L2),Validation,0.8699,0.6633,0.7101,0.3551,0.4734,0.8402,0.5871,334,0.194,0.0002,42,"L2 penalty, C=1"
+Logistic regression (L2),Test,0.8514,0.6216,0.6063,0.279,0.3821,0.856,0.5357,334,0.194,0.0006,42,"L2 penalty, C=1"
+SVM (RBF),Validation,0.8693,0.6265,0.8202,0.2645,0.4,0.8531,0.622,1996,0.9777,0.2638,42,"RBF kernel, C=1, gamma='scale'"
+SVM (RBF),Test,0.8622,0.6048,0.7922,0.221,0.3456,0.8584,0.5732,1996,0.9777,0.262,42,"RBF kernel, C=1, gamma='scale'"
+KNN (k=5),Validation,0.8335,0.5877,0.488,0.221,0.3042,0.7026,0.312,0,0.0008,0.3806,42,"k=5, stores all training rows"
+KNN (k=5),Test,0.8317,0.5749,0.4732,0.192,0.2732,0.6703,0.2956,0,0.0008,0.374,42,"k=5, stores all training rows"
