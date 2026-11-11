@@ -1,0 +1,8 @@
+{
+    "Model": "XGBoost",
+    "Configuration": "Original configuration",
+    "Validation PR-AUC": 0.6506046615179724,
+    "Threshold": 0.4,
+    "Seed": 42,
+    "Selection Metric": "Validation PR-AUC"
+}
