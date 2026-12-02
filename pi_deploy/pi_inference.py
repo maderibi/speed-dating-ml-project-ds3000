@@ -5,14 +5,14 @@ DS3000 Project - Group 5 - Raspberry Pi deployment (Speed-Dating match predictio
 Usage:
     python3 pi_inference.py <checkpoint.npz> <data_file.xlsx | data_file.csv>
 
-Same idea as Lab 7: the trained model is stored in an .npz file and run with NumPy only
+The trained model is stored in an .npz file and run with NumPy only
 (XGBoost is NOT needed on the Pi). The script:
   1. loads the data and rebuilds the SAME train / validation / test split as the notebook
      (same seed, same date-pair grouping), so the test set is never used for fitting;
   2. fits the preprocessing (imputer, scaler, one-hot encoder) on the TRAINING rows only;
   3. runs the stored trees on the test rows and prints accuracy, inference time and predictions.
 
-Install on the Pi (same style as Lab 7):
+Install on the Pi:
     sudo apt install -y python3-numpy python3-pandas python3-sklearn python3-openpyxl
 """
 import sys
