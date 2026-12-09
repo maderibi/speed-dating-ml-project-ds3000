@@ -1,41 +1,84 @@
-# SpeedDating Machine Learning Project
+# Predicting Mutual Matches in Speed-Dating Using Machine Learning
 
-## Overview
-
-This repository contains the code, dataset, and analysis for our machine learning project using the **SpeedDating** dataset from OpenML.
-
-The project focuses on exploring the dataset, identifying the prediction target, determining the appropriate machine learning task, and developing and evaluating machine learning models.
-
-## Dataset
-
-* **Dataset:** SpeedDating
-* **Source:** OpenML
-* **OpenML Dataset ID:** 40536
-* **File:** `SpeedDating.arff`
-* **Task:** Binary classification
-* **Target variable:** `match`
-
-The `match` variable indicates whether a pair of participants matched.
-
-## Project Objectives
-
-1. Week 2 Lab 1: Environment setup and SLR tutorial. Claim a dataset; run initial exploratory analysis; identify the target column and confirm whether the task is regression or classification. 
-2. Week 3 Lab 2: Clean the data, handle missing values, and create and freeze the train/validation/test split. 
-3. Week 4 Lab 3: Maximum likelihood; fit baseline regression model on the training split and record test performance. 
-4. Week 5 Lab 4: Fit and compare classifiers (LR, SVM, KNN); justify the evaluation metric for your dataset. 
-5. Week 7 Lab 5: STAGE 1 DEMO - Present data preparation, EDA, the frozen data split, and baseline results; justify the metric choice and the handling of missing values. 
-6. Week 8 Lab 6: Regularization, CV, model selection, and DT/XGB/RF. Apply regularization and crossvalidation; add ensembles to your project. 
-7. Week 9 Lab 7: Train an MLP on your dataset; inspect learning curves and check for overfitting. 
-8. Week 10 Lab 8: STAGE 2 DEMO - Compare model families on frozen test set; tune them on validation data only; report the hyperparameter search and the computational cost of each model. 
-9. Week 11 Lab 9: Clustering and CNN. Add unsupervised structure to your analysis (if applicable); groups with image datasets build their CNN here.
-10. Week 12 Lab 10: Dimensionality reduction tutorial. Apply PCA or another reduction method and report what it reveals about the feature space.
-11. Week 13 Lab 11: STAGE 3 FINAL DEMO - One evaluation on the frozen test set, reported once. Additional analysis (e.g., uncertainty/fairness discussion; optional), robustness/sensitivity evidence, deployment limitations, failure and limitations analysis. Present the complete project end-to-end through code and outputs. Hardware deployment (optional). 
+**Course:** DS3000A – Introduction to Machine Learning  
+**Institution:** Western University  
+**Group:** 05  
+**Dataset:** 35
 
 ## Group Members
 
-* Monilolaoluwa Aderibigbe
-* Emily Wu
-* Yuezhuo Xie
+- Monilolaoluwa Aderibigbe
+- Emily Wu
+- Yuezhuo Xie
 
+## Project Description
 
-This repository is being developed as part of a machine learning course project. The notebook and analysis will be updated as the project progresses.
+This project investigates whether machine learning can predict mutual matches following speed-dating interactions using participant characteristics, preferences and partner evaluations.
+
+Traditional classifiers, tree-based ensembles and neural networks are compared under consistent data partitioning, preprocessing and evaluation conditions. Additional analyses include hyperparameter optimisation, clustering, dimensionality reduction, uncertainty, fairness and robustness testing.
+
+## Dataset
+
+- **Dataset:** SpeedDating
+- **Source:** OpenML
+- **OpenML Dataset ID:** 40536
+- **Dataset URL:** https://www.openml.org/d/40536
+- **File:** `speeddating.arff`
+- **Observations:** 8,378
+- **Columns:** 123
+- **Task:** Binary classification
+- **Target variable:** `match`
+
+A mutual match occurs when both participants express interest in meeting again.
+
+## Environment Setup
+
+The project was tested using Python 3.12.14. All required Python dependencies and their versions are provided in `requirements.txt`.
+
+Install the dependencies using:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+## Execution Instructions
+
+1. Clone or download this repository.
+2. Install the required dependencies.
+3. Ensure `speeddating.arff` is located in the root directory alongside the notebook.
+4. Open `DS3000_Project_Group05.ipynb` using a compatible Jupyter notebook environment.
+5. Restart the kernel and execute all cells sequentially from top to bottom.
+6. Review the generated figures, tables and experimental results.
+7. Verify successful execution of the final smoke test.
+
+**Expected runtime:** [Insert measured runtime]
+
+## Evaluation Protocol
+
+- Training observations: 5,026
+- Validation observations: 1,676
+- Test observations: 1,676
+- Random seed: 42
+- Primary evaluation metric: Average precision (labelled PR-AUC in the notebook)
+
+Model selection and threshold optimisation are conducted using validation data, while the test set is reserved for final evaluation.
+
+## Final Results
+
+XGBoost was selected as the final model based on validation performance.
+
+| Metric | Result |
+|---|---:|
+| Test Average Precision | 0.5856 |
+| Majority-Class Baseline Average Precision | 0.1647 |
+| Selected Classification Threshold | 0.40 |
+| Test Recall | 0.4275 |
+| Test F1-Score | 0.5119 |
+
+## Reproducibility
+
+The notebook contains the complete modelling pipeline, saved data partition indices, experimental results and figure-generation code. Model checkpoints and configuration files support reproducibility.
+
+The `pi_deploy/` directory contains supplementary Raspberry Pi deployment files.
+
+**Recorded project commit:** [Insert commit hash]
