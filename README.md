@@ -83,4 +83,4 @@ The notebook contains the complete modelling pipeline, saved data partition indi
 
 The `pi_deploy/` directory contains supplementary Raspberry Pi deployment files.
 
-**Recorded project commit:** [Insert commit hash]
+**Recorded project commit:** a4260feccc932d92b6fbdc69b10fc150ea2681be
