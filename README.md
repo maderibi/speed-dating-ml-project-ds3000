@@ -51,7 +51,7 @@ python -m pip install -r requirements.txt
 6. Review the generated figures, tables and experimental results.
 7. Verify successful execution of the final smoke test.
 
-**Expected runtime:** Approximately 1.51 minutes (90.56 seconds)
+**Expected runtime:** Approximately 1.58 minutes (94.87 seconds)
 on the development computer, excluding optional Raspberry Pi
 deployment. Runtime may vary depending on hardware.
 
